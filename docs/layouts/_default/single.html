@@ -1,0 +1,19 @@
+{{ define "main" }}
+<article class="page">
+  <header class="page-header">
+    <h1>{{ .Title }}</h1>
+    {{ with .Summary }}<p class="lead">{{ . }}</p>{{ end }}
+  </header>
+  <div class="page-grid">
+    <div class="content">
+      {{ .Content }}
+    </div>
+    {{ if or (gt (len .TableOfContents) 20) }}
+    <aside class="toc" aria-label="Table of contents">
+      <div class="toc-title">On this page</div>
+      {{ .TableOfContents }}
+    </aside>
+    {{ end }}
+  </div>
+</article>
+{{ end }}

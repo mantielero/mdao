@@ -1,0 +1,41 @@
+# Virtual environments and Python tooling
+.venv/
+venv/
+env/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.benchmarks/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Packaging and local installs
+.pip/
+pip-wheel-metadata/
+
+# Hugo generated output and locks
+docs/public/
+docs/resources/_gen/
+docs/.hugo_build.lock
+.hugo_build.lock
+
+# Local study outputs and scratch files
+out/
+tmp/
+*.log
+
+# Editors and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

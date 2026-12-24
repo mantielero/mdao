@@ -1,0 +1,19 @@
+{
+  "coolprop": {
+    "Combustor": true,
+    "Turbine": true,
+    "ShaftBalance": true,
+    "LoadCompressor": true,
+    "CoreCompressor": true
+  },
+  "cantera": {
+    "CanteraCombustor": true,
+    "CanteraTurbine": true,
+    "CanteraShaftBalance": true
+  },
+  "off_design": {
+    "CompressorMap": true,
+    "TurbineMap": true,
+    "FlowBalance": true
+  }
+}

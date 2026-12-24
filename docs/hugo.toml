@@ -1,0 +1,64 @@
+baseURL = "https://mantielero.github.io/mdao/"
+canonifyURLs = true
+locale = "en-US"
+title = "APU MDAO"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term", "RSS"]
+
+[params]
+  description = "Modular GEMSEO + CoolProp + Cantera models and studies for aircraft APU and rotary-engine trade-offs."
+  author = "APU MDAO"
+  tagline = "Real-gas propulsion MDAs, off-design maps, multipoint MDO and architecture trade-offs in GEMSEO."
+
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    style = "monokai"
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.goldmark.extensions.passthrough]
+    enable = true
+    [markup.goldmark.extensions.passthrough.delimiters]
+      block = [["\\[", "\\]"], ["$$", "$$"]]
+      inline = [["\\(", "\\)"], ["$", "$"]]
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[[menu.main]]
+  name = "Overview"
+  url = "/docs/"
+  weight = 10
+[[menu.main]]
+  name = "Architecture"
+  url = "/docs/architecture/"
+  weight = 20
+[[menu.main]]
+  name = "Variables"
+  url = "/docs/variables/"
+  weight = 30
+[[menu.main]]
+  name = "Tutorial phases"
+  url = "/docs/phases/"
+  weight = 40
+[[menu.main]]
+  name = "Diagrams & results"
+  url = "/docs/diagrams/"
+  weight = 50
+[[menu.main]]
+  name = "Cooling & eductor"
+  url = "/docs/cooling-eductor/"
+  weight = 60
+[[menu.main]]
+  name = "Trade-off"
+  url = "/docs/tradeoff/"
+  weight = 70
+[[menu.main]]
+  name = "Math"
+  url = "/docs/math/"
+  weight = 80
+[[menu.main]]
+  name = "Legacy & ADR"
+  url = "/docs/legacy-adr/"
+  weight = 90

@@ -1,0 +1,32 @@
+{
+  "on_design_cases": 3,
+  "off_design_cases": 5,
+  "tradeoff_figures": {
+    "mission": "/home/jose/Documentos/src/python/mdao/docs/static/images/tradeoff/tradeoff_mission.png",
+    "temperature": "/home/jose/Documentos/src/python/mdao/docs/static/images/tradeoff/tradeoff_temperature_sweep.png",
+    "power": "/home/jose/Documentos/src/python/mdao/docs/static/images/tradeoff/tradeoff_power_sweep.png",
+    "feasibility": "/home/jose/Documentos/src/python/mdao/docs/static/images/tradeoff/tradeoff_feasibility.png",
+    "cooling": "/home/jose/Documentos/src/python/mdao/docs/static/images/tradeoff/tradeoff_cooling.png",
+    "eductor": "/home/jose/Documentos/src/python/mdao/docs/static/images/tradeoff/tradeoff_eductor.png"
+  },
+  "mdo_optimum": {
+    "pi_c_d": 6.862927545282467,
+    "m_core_d": 2.1497555944304465
+  },
+  "images": [
+    "architecture.png",
+    "compressor_map.png",
+    "mdo_design_space.png",
+    "mdo_history.png",
+    "n2_off_design.png",
+    "n2_on_design.png",
+    "offdesign_envelope.png",
+    "tradeoff_cooling.png",
+    "tradeoff_eductor.png",
+    "tradeoff_feasibility.png",
+    "tradeoff_mission.png",
+    "tradeoff_power_sweep.png",
+    "tradeoff_temperature_sweep.png",
+    "ts_on_design.png"
+  ]
+}

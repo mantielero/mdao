@@ -1,0 +1,40 @@
+{
+  "apu": {
+    "weighted_mf_kgh": 85.22511735794835,
+    "weighted_SFC_eq_kgh_per_kWe": 0.5481804353728081,
+    "weighted_SFC_elec_kgh_per_kWe": 1.1796346774350375,
+    "weighted_EGT_C": 393.957013885429,
+    "weighted_Q_cooling_kW": 169.81506763195023,
+    "weighted_W_cool_aux_kW": 3.0566712173751043,
+    "weighted_useful_kW": 170.33496311590645,
+    "all_feasible": true,
+    "mass_volume": {
+      "mass_kg": 1176.3446815151055,
+      "volume_m3": 1.647463030689773
+    }
+  },
+  "rotary": {
+    "weighted_mf_kgh": 37.25304306259658,
+    "weighted_SFC_eq_kgh_per_kWe": 0.22407375030578536,
+    "weighted_SFC_elec_kgh_per_kWe": 0.5229929483118572,
+    "weighted_EGT_C": 798.459623373027,
+    "weighted_Q_cooling_kW": 136.243883294152,
+    "weighted_W_cool_aux_kW": 2.4523898992947357,
+    "weighted_useful_kW": 170.33496311590645,
+    "all_feasible": true,
+    "mass_volume": {
+      "mass_kg": 783.1966582538583,
+      "volume_m3": 1.0823127472517304
+    }
+  },
+  "delta_pct": {
+    "weighted_mf_kgh": 128.7735721743427,
+    "weighted_SFC_eq_kgh_per_kWe": 144.6428618366614,
+    "weighted_EGT_C": -404.50260948759797
+  },
+  "sizing": {
+    "P_design_kW": 245.7175145382795,
+    "Q_cooling_apu_dp_kW": 216.6936861070062,
+    "eductor_enabled": false
+  }
+}

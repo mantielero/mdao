@@ -1,0 +1,19 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">GEMSEO 6.x &middot; CoolProp &middot; Cantera</span>
+    <h1>APU MDAO</h1>
+    <p class="hero-lead">{{ site.Params.tagline }}</p>
+    <div class="hero-actions">
+      <a class="button primary" href="{{ "/docs/architecture/" | relURL }}">Explore architecture</a>
+      <a class="button" href="{{ "/docs/tradeoff/" | relURL }}">Trade-off results</a>
+    </div>
+  </div>
+  <div class="hero-metrics">
+    <div class="metric"><strong>3</strong><span>on-design cases</span></div>
+    <div class="metric"><strong>5</strong><span>off-design envelope points</span></div>
+    <div class="metric"><strong>2</strong><span>architectures compared</span></div>
+  </div>
+</section>
+{{ .Content }}
+{{ end }}

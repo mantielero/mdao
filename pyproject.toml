@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apu-mdao"
+version = "0.1.0"
+description = "MDAO library for auxiliary power unit (APU) and rotary-engine trade-off studies on GEMSEO, CoolProp and Cantera"
+readme = "docs/content/_index.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.0",
+    "scipy>=1.11",
+    "gemseo>=6.0",
+    "CoolProp>=6.6",
+    "cantera>=3.0",
+    "matplotlib>=3.8",
+    "ruamel.yaml>=0.18",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
